@@ -68,3 +68,10 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+# Llaves de firma y builds (no subir)
+*.keystore
+*.jks
+*.apk
+*.aab
+keystore.properties
